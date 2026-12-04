@@ -1,74 +1,54 @@
-/* ===== 1. RESET ===== */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
 }
-
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: Arial, sans-serif;
-    background: #f8fafc;
-    color: #1e293b;
-    line-height: 1.6;
-}
-
-a {
-    text-decoration: none;
+  background-color: #f8fafc;
+  color: #1e293b;
 }
 
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding: 16px 5%;
-    background: #ffffff;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 5%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
-
 .logo {
-    color: #2563eb;
-    font-size: 24px;
-    font-weight: bold;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+  text-decoration: none;
 }
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 22px;
-}
-
 .nav-links a {
-    color: #475569;
-    font-size: 14px;
-    font-weight: 600;
+  margin-right: 25px;
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
 }
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: #2563eb;
+.nav-links a:hover {
+  color: #2563eb;
 }
-
-.nav-links .signin-btn {
-    background: #2563eb;
-    color: #ffffff;
-    padding: 9px 16px;
+.signin-btn {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 20px;
     border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-.nav-links .signin-btn:hover {
-    background: #1d4ed8;
+.signin-btn:hover {
+    background-color: #1D4ED8;
 }
-
 .hero {
     padding: 75px 20px 45px;
     text-align: center;
@@ -109,12 +89,11 @@ a {
     color: #ffffff;
     border-radius: 7px;
     font-weight: bold;
-    transition: background 0.2s, transform 0.2s;
+    text-decoration: none;
 }
 
 .hero-btn:hover {
     background: #1d4ed8;
-    transform: translateY(-2px);
 }
 
 .hero-stats {
@@ -183,7 +162,6 @@ a {
 }
 
 .course-card:hover {
-    transform: translateY(-5px);
     box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
 }
 
@@ -194,20 +172,6 @@ a {
     gap: 10px;
     margin-bottom: 22px;
 }
-
-.course-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 48px;
-    height: 48px;
-    border-radius: 10px;
-    background: #eff6ff;
-    color: #2563eb;
-    font-size: 22px;
-    font-weight: bold;
-}
-
 .category {
     font-size: 10px;
     font-weight: bold;
@@ -289,7 +253,7 @@ a {
     color: #2563eb;
     font-size: 14px;
     font-weight: bold;
-    transition: background 0.2s, color 0.2s;
+    text-decoration: none;
 }
 
 .course-btn span {
@@ -301,7 +265,6 @@ a {
     color: #ffffff;
 }
 
-/* ===== 11. FINAL CTA ===== */
 .final-cta {
     margin-top: 70px;
     padding: 60px 20px;
@@ -323,7 +286,7 @@ a {
 
 .footer {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     flex-wrap: wrap;
     gap: 15px;
@@ -339,59 +302,3 @@ a {
     font-weight: bold;
 }
 
-/* ===== 13. TABLET ===== */
-@media (max-width: 1000px) {
-    .course-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .navbar {
-        padding: 15px 3%;
-    }
-
-    .nav-links {
-        gap: 14px;
-    }
-}
-
-@media (max-width: 650px) {
-    .navbar {
-        flex-direction: column;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .nav-links a {
-        font-size: 12px;
-    }
-
-    .hero {
-        padding-top: 50px;
-    }
-
-    .hero-stats {
-        gap: 25px;
-    }
-
-    .courses-section {
-        width: 92%;
-        margin: 45px auto;
-    }
-
-    .course-grid {
-        grid-template-columns: 1fr;
-        gap: 18px;
-    }
-
-    .course-card {
-        padding: 21px;
-    }
-
-    .footer {
-        flex-direction: column;
-        text-align: center;
-    }
-}

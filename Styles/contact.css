@@ -1,56 +1,41 @@
-
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
 }
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8fafc;
-    color: #1e293b;
-    line-height: 1.6;
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
 }
+
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding: 16px 5%;
-    background-color: #ffffff;
-    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 5%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
-
 .logo {
-    font-size: 24px;
-    font-weight: bold;
-    color: #2563eb;
-    text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+  text-decoration: none;
 }
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
 .nav-links a {
-    color: #475569;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 500;
+  margin-right: 25px;
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
 }
-
-.nav-links a:hover,
-.nav-links a.active {
-    color: #2563eb;
+.nav-links a:hover {
+  color: #2563eb;
 }
-
 .signin-btn {
     background-color: #2563EB;
     color: #FFFFFF;
@@ -63,7 +48,7 @@ body {
 }
 
 .signin-btn:hover {
-    background-color: #1d4ed8;
+    background-color: #1D4ED8;
 }
 
 main {
@@ -168,7 +153,6 @@ main {
     margin-bottom: 8px;
 }
 
-/* ===== 7. FORM ===== */
 .form-description {
     color: #64748b;
 }
@@ -248,46 +232,3 @@ main {
     text-decoration: none;
 }
 
-@media (max-width: 850px) {
-    .contact-container {
-        grid-template-columns: 1fr;
-    }
-}
-
-@media (max-width: 600px) {
-    .navbar {
-        flex-direction: column;
-        padding: 15px;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .nav-links a {
-        font-size: 13px;
-    }
-
-    main {
-        width: 94%;
-        margin: 15px auto;
-    }
-
-    .contact-hero {
-        padding: 25px 5px;
-    }
-
-    .contact-hero h1 {
-        font-size: 29px;
-    }
-
-    .contact-info,
-    .contact-form-box {
-        padding: 20px;
-    }
-
-    .footer {
-        flex-direction: column;
-    }
-}

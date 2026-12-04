@@ -1,49 +1,40 @@
 * {
-   box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
 }
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8fafc;
-    color: #1e293b;
-    line-height: 1.6;
-    padding-bottom: 60px;
+  background-color: #f8fafc;
+  color: #1e293b;
 }
-
-        
 
 .navbar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-    background-color: white;
-    padding: 15px 5%;
-    box-shadow: 0 2px 5px #00000010;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 5%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
-
 .logo {
-    font-size: 22px;
-    font-weight: bold;
-    color: #2563eb;
-    text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+  text-decoration: none;
 }
-
 .nav-links a {
-    margin-right: 20px;
-    text-decoration: none;
-    color: #475569;
-    font-weight: 500;
+  margin-right: 25px;
+  text-decoration: none;
+  color: #475569;
+  font-weight: 500;
 }
-
 .nav-links a:hover {
-    color: #2563eb;
+  color: #2563eb;
 }
-
 .signin-btn {
     background-color: #2563EB;
     color: #FFFFFF;
@@ -58,6 +49,7 @@ body {
 .signin-btn:hover {
     background-color: #1D4ED8;
 }
+
 main {
     width: 90%;
     max-width: 1000px;
@@ -128,21 +120,24 @@ hr {
     margin: 25px auto;
 }
 
-footer {
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 25px;
+    margin-top: 35px;
+    background-color: white;
+    border-top: 1px solid #e2e8f0;
     text-align: center;
-    padding: 15px;
 }
 
-footer a {
+.footer a {
     color: #2563eb;
     text-decoration: none;
-    font-weight: bold;
 }
-
-footer a:hover {
-    text-decoration: underline;
-}
-@media (max-width: 600px) {
+/* @media (max-width: 600px) {
     main {
         width: 95%;
         margin: 15px auto;
@@ -180,4 +175,4 @@ footer a:hover {
         padding: 8px;
         font-size: 13px;
     }
-}
+} */
