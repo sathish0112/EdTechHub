@@ -232,3 +232,47 @@ main {
     text-decoration: none;
 }
 
+
+@media (max-width: 850px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+        margin: 15px auto;
+    }
+
+    .contact-hero {
+        padding: 25px 5px;
+    }
+
+    .contact-hero h1 {
+        font-size: 29px;
+    }
+
+    .contact-info,
+    .contact-form-box {
+        padding: 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+    }
+}

@@ -137,7 +137,7 @@ hr {
     color: #2563eb;
     text-decoration: none;
 }
-/* @media (max-width: 600px) {
+@media (max-width: 600px) {
     main {
         width: 95%;
         margin: 15px auto;
@@ -175,4 +175,4 @@ hr {
         padding: 8px;
         font-size: 13px;
     }
-} */
+}

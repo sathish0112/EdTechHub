@@ -240,3 +240,61 @@ body {
     color: #2563eb;
     text-decoration: none;
 }
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .video-placeholder {
+        min-height: 250px;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .container {
+        width: 94%;
+        margin: 18px auto;
+        gap: 18px;
+    }
+
+    .video-placeholder {
+        min-height: 220px;
+        padding: 20px;
+    }
+
+    .video-placeholder h3 {
+        font-size: 18px;
+    }
+
+    .interactive-box,
+    .sidebar {
+        padding: 16px;
+    }
+
+    .tabs {
+        flex-direction: column;
+    }
+
+    .tab {
+        text-align: left;
+    }
+}

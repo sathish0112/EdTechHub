@@ -142,4 +142,17 @@
 
 </body>
 
+<script>
+const contactForm = document.querySelector("#contact-form");
+
+contactForm.addEventListener("submit", (e) => {
+  e.preventDefault()
+  alert("Form is submitted");
+
+  contactForm.reset(); 
+
+  });
+
+</script>
+
 </html>

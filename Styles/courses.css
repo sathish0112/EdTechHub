@@ -158,7 +158,6 @@ body {
     border: 1px solid #e2e8f0;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
-    transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .course-card:hover {
@@ -302,3 +301,58 @@ body {
     font-weight: bold;
 }
 
+@media (max-width: 1000px) {
+    .course-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        padding: 15px 3%;
+    }
+
+    .nav-links {
+        gap: 14px;
+    }
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding-top: 50px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+    }
+
+    .courses-section {
+        width: 92%;
+        margin: 45px auto;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .course-card {
+        padding: 21px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
