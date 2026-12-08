@@ -124,7 +124,6 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-shrink: 0;
     width: 42px;
     height: 42px;
     background-color: rgba(255, 255, 255, 0.15);
@@ -182,9 +181,6 @@ main {
     outline: none;
 }
 
-.form-group textarea {
-    resize: vertical;
-}
 
 .form-group input:focus,
 .form-group select:focus,
